@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.p12
+__pycache__/
+*.pyc
+node_modules/
+.mcp-publisher*

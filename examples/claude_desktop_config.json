@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "primer-msd": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://msd.linn.services/mcp"]
+    }
+  }
+}

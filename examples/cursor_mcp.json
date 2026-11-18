@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "primer-msd": {
+      "url": "https://msd.linn.services/mcp"
+    }
+  }
+}
