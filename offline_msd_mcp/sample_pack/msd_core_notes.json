@@ -1,0 +1,30 @@
+[
+  {
+    "id": "msd_aaer_01",
+    "title": "AAER Framework: Adopt, Adapt, Expand, Respond",
+    "source": "DCED / Springfield Centre Open MSD Reference",
+    "tags": "aaer systemic-change crowding-in sustainability",
+    "body": "Systemic change in Market Systems Development is assessed across four stages: Adopt (pilot market actors test an innovation with co-investment), Adapt (actors refine and own the business model without donor subsidy), Expand (competitors crowd in and replicate), and Respond (supporting functions and rules adjust to sustain the change)."
+  },
+  {
+    "id": "dced_nai_02",
+    "title": "DCED Standard: Net Additional Income and Attribution",
+    "source": "DCED Results Measurement Standard",
+    "tags": "dced attribution deadweight displacement results-chain",
+    "body": "Programs must never claim 100% of gross income gains. Net Additional Income (NAI) deducts deadweight (what would have happened anyway), displacement (crowding out existing producers), and substitution. Full-time equivalent (FTE) employment is normalized at 240 working days per year."
+  },
+  {
+    "id": "last_mile_cash_03",
+    "title": "Last-Mile Dealer Cash Discipline vs. Consignment Risk",
+    "source": "Field Operations Reference",
+    "tags": "retail dealer working-capital consignment cash-down",
+    "body": "In high-inflation or crisis economies, open consignment ties up distributor working capital in unpaid village receivables and erodes real margin. Transitioning rural retail partners from open consignment toward 7-to-14 day cash-down inventory cycles protects dealer solvency."
+  },
+  {
+    "id": "offline_resilience_04",
+    "title": "Offline-First Evidence Collection in Low-Bandwidth Zones",
+    "source": "Community Data Governance Note",
+    "tags": "offline-first pii-redaction local-storage kobo",
+    "body": "Field teams operating under intermittent power and connectivity require local-first storage (SQLite FTS5) with automatic PII stripping at ingestion so sensitive farmer or household identifiers never leave local custody."
+  }
+]

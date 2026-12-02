@@ -76,6 +76,14 @@ curl -s -X POST https://msd.linn.services/mcp \
 
 See [examples/rest_examples.sh](examples/rest_examples.sh) and [examples/python_client.py](examples/python_client.py) for more snippets.
 
+## Offline-First Local Runtime (`offline_msd_mcp`)
+
+For low-bandwidth, blackout-prone, or air-gapped environments, this repository also includes a zero-dependency Python 3 + SQLite FTS5 stdio MCP server in [`offline_msd_mcp/`](offline_msd_mcp/README.md) with automatic PII redaction and deterministic MSD math/linting tools.
+
+```bash
+python3 offline_msd_mcp/test_offline_mcp.py
+```
+
 ## Repository Scope & Open Knowledge Notice
 
 This public repository contains documentation, client examples, and the Official MCP Registry `server.json` manifest for the hosted remote endpoint at `https://msd.linn.services/mcp`.
