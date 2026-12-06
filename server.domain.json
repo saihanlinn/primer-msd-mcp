@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "services.linn/msd",
+  "title": "Primer Market Systems (MSD) & DCED Engine",
+  "description": "MSD/M4P tools: DCED math, dealer deals, 2,562 evidence guides, and live donor RFPs.",
+  "version": "1.4.0",
+  "websiteUrl": "https://primer.linn.services/market-systems/",
+  "icons": [
+    {
+      "src": "https://primer.linn.services/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "500x500"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/saihanlinn/primer-msd-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://msd.linn.services/mcp"
+    }
+  ]
+}
